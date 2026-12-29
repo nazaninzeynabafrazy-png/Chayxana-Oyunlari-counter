@@ -5,7 +5,7 @@ Tek bir web uygulamasında **32 klasik ve rahat oyun**.
 
 **Oyna:** https://oyna.chayxana-oyunlari.workers.dev/
 
-**PWA: ** https://pwa.chayxana-oyunlari.workers.dev/
+**PWA:** https://pwa.chayxana-oyunlari.workers.dev/
 
 ## Özellikler
 - 32 oyun
