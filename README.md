@@ -4,6 +4,7 @@ Tek bir web uygulamasında **32 klasik ve rahat oyun**.
 İngilizce, Farsça ve Azerbaycan Türkçesi (Arap alfabesi) ile oynanır.
 
 **Oyna:** https://oyna.chayxana-oyunlari.workers.dev/
+**PWA: ** https://pwa.chayxana-oyunlari.workers.dev/
 
 ## Özellikler
 - 32 oyun
