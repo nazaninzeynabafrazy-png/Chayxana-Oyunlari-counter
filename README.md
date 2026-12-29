@@ -1,9 +1,23 @@
-# Çayxana Oyunları counter
+# Çayxana Oyunları
 
-The online service for The Parlour: live player count, invite counter, clans (names, avatars, preset chat, weekly ranking, shared chest) and optional G-rated GIFs.
+Tek bir web uygulamasında **32 klasik ve rahat oyun**.
+İngilizce, Farsça ve Azerbaycan Türkçesi (Arap alfabesi) ile oynanır.
 
-- `cloudflare-worker.js` — the service (Cloudflare Worker with one Durable Object).
-- `wrangler.toml` — its settings. Deploy with `npx wrangler deploy` (Workers & Pages, no build command).
-- Optional secret `GIPHY_KEY` turns on GIFs in chat.
+**Oyna:** https://oyna.chayxana-oyunlari.workers.dev/
 
-Check it works: open `/count` (shows `{"users":0}`) and `/clan/list` (shows `{"ok":true,"clans":[]}`).
+## Özellikler
+- 32 oyun
+- Üç dil: EN / FA / AZB
+- Çevrimdışı destek (PWA)
+- Favoriler ve son oynanan oyunlar
+
+## Ana dosyalar
+- `index.html`: oyun
+- `extras.js`: ek özellikler ve düzeltmeler (`index.html` ile birlikte gerekli)
+- `sw.js`, `manifest.webmanifest`: çevrimdışı destek ve kurulum
+- `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`: ikonlar
+- `privacy.html`: gizlilik politikası
+
+## Lisanslar
+© 2026 Çayxana Oyunları.
+Üçüncü taraf kütüphane, resim ve kelime listeleri kendi lisanslarına tabidir (`three.min.js`: MIT; kötü kelime listesi LDNOOBW: CC BY 4.0).
