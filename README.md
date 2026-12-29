@@ -1,25 +1,23 @@
-# Çayxana Oyunları
+**32 classic and casual games** in a single web application.
+Available in English, Persian, and Azerbaijani (Arabic script).
 
-Tek bir web uygulamasında **32 klasik ve rahat oyun**.
-İngilizce, Farsça ve Azerbaycan Türkçesi (Arap alfabesi) ile oynanır.
-
-**Oyna:** https://oyna.chayxana-oyunlari.workers.dev/
+**Play:** https://oyna.chayxana-oyunlari.workers.dev/
 
 **PWA:** https://pwa.chayxana-oyunlari.workers.dev/
 
-## Özellikler
-- 32 oyun
-- Üç dil: EN / FA / AZB
-- Çevrimdışı destek (PWA)
-- Favoriler ve son oynanan oyunlar
+## Features
+- 32 games
+- Three languages: EN / FA / AZB
+- Offline support (PWA)
+- Favorites and recently played games
 
-## Ana dosyalar
-- `index.html`: oyun
-- `extras.js`: ek özellikler ve düzeltmeler (`index.html` ile birlikte gerekli)
-- `sw.js`, `manifest.webmanifest`: çevrimdışı destek ve kurulum
-- `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`: ikonlar
-- `privacy.html`: gizlilik politikası
+## Main files
+- `index.html`: the game
+- `extras.js`: additional features and fixes (required alongside `index.html`)
+- `sw.js`, `manifest.webmanifest`: offline support and installation
+- `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`: icons
+- `privacy.html`: privacy policy
 
-## Lisanslar
+## Licenses
 © 2026 Çayxana Oyunları.
-Üçüncü taraf kütüphane, resim ve kelime listeleri kendi lisanslarına tabidir (`three.min.js`: MIT; kötü kelime listesi LDNOOBW: CC BY 4.0).
+Third-party libraries, images, and word lists are subject to their respective licenses (`three.min.js`: MIT; profanity list LDNOOBW: CC BY 4.0).
